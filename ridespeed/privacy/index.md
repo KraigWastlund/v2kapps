@@ -4,7 +4,7 @@ permalink: /ridespeed/privacy/
 ---
 ## RideSpeed Privacy Policy
 
-Effective: 23 November 2026  
+Effective: 30 December 2026  
 App: RideSpeed (bundle id com.v2kapps.motometer) by Kraig Wastlund.  
 Contact: [v2kapps@gmail.com](mailto:v2kapps@gmail.com?subject=RideSpeed%20privacy)
 
@@ -103,7 +103,7 @@ version, and whether the build is TestFlight or production, and recent app log l
 tries to remove email addresses and secrets from logs, but please don't include personal
 information.
 Feedback goes through a Firebase Cloud Function (Google receives the request, including its IP
-address, while it handles it) and is stored as a private GitHub issue that only I can read. I keep
+address, while it handles it) and is stored as a private GitHub issue that only the RideSpeed developers can read. I keep
 feedback as long as it helps me fix or improve RideSpeed. RideSpeed has no email field, so I can't
 reply unless you write to me at the address above.
 
